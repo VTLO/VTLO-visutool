@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="VTLO-visutool: any workflow as a clickable 3D pipeline">
+<defs>
+<radialGradient id="glow" cx="76%" cy="52%" r="48%"><stop offset="0" stop-color="#e8571f" stop-opacity=".26"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#ff8a4d"/><stop offset="1" stop-color="#fff"/>
+<animate attributeName="x1" values="-1;1" dur="7s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="topg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3d44"/><stop offset="1" stop-color="#23252a"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+<style>
+.k{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:600;font-size:14px;letter-spacing:.32em;fill:#e8571f}
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:200;font-size:76px;letter-spacing:-.02em}
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:18px;fill:#a8b0bb}
+.m{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:600;font-size:12.5px;letter-spacing:.16em}
+.lb{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:11px;fill:#6c7480;text-anchor:middle;letter-spacing:.08em}
+.cmd{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:20px;fill:#e9ecef}
+.in{opacity:0;animation:in .9s forwards}.d1{animation-delay:.1s}.d2{animation-delay:.4s}.d3{animation-delay:.7s}.d4{animation-delay:1s}.d5{animation-delay:1.3s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.scan{animation:scan 6s linear infinite}@keyframes scan{0%{transform:translateY(-10px)}100%{transform:translateY(370px)}}
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+.bob{animation:bob 4.4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.top{animation:lit 7.2s infinite}@keyframes lit{0%,14%{fill:#e8571f}22%,100%{fill:url(#topg)}}
+.edge{stroke-dasharray:5 7;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+.halo{transform-box:fill-box;transform-origin:center;animation:halo 3s ease-out infinite}@keyframes halo{0%{transform:scale(.4);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+</style>
+</defs>
+<rect width="1200" height="360" fill="#07080a"/><rect width="1200" height="360" fill="url(#grid)"/><rect width="1200" height="360" fill="url(#glow)"/>
+<rect class="scan" width="1200" height="2" fill="#e8571f" opacity=".16"/>
+
+<g fill="none" stroke="#e8571f" stroke-opacity=".55" stroke-width="1.6">
+<path class="edge" d="M748 198 L858 128"/>
+<path class="edge" d="M748 198 L858 268"/>
+<path class="edge" d="M858 128 L968 198"/>
+<path class="edge" d="M858 268 L968 198"/>
+<path class="edge" d="M968 198 L1074 128"/>
+<path class="edge" d="M968 198 L1074 268"/>
+</g>
+<circle r="4" fill="#ffb27a"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M748 198 L858 128"/><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#ffb27a"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M748 198 L858 268"/><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#ffb27a"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M858 128 L968 198"/><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#ffb27a"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M858 268 L968 198"/><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#ffb27a"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M968 198 L1074 128"/><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#ffb27a"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite" path="M968 198 L1074 268"/><animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="2.0s" repeatCount="indefinite"/></circle>
+<g><ellipse class="halo" cx="748" cy="198" rx="44" ry="24" fill="none" stroke="#e8571f" stroke-width="1.5" style="animation-delay:0.0s"/><g class="bob" style="animation-delay:-0.0s">
+<polygon points="722,184 748,199 748,225 722,210" fill="#1b1d21" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon points="774,184 748,199 748,225 774,210" fill="#111215" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon class="top" style="animation-delay:0.0s" points="748,169 774,184 748,199 722,184" fill="url(#topg)" stroke="#ff8a4d" stroke-opacity=".8"/>
+</g><text class="lb" x="748" y="252">skill</text></g>
+<g><ellipse class="halo" cx="858" cy="128" rx="44" ry="24" fill="none" stroke="#e8571f" stroke-width="1.5" style="animation-delay:0.6s"/><g class="bob" style="animation-delay:-0.7s">
+<polygon points="832,114 858,129 858,155 832,140" fill="#1b1d21" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon points="884,114 858,129 858,155 884,140" fill="#111215" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon class="top" style="animation-delay:1.2s" points="858,99 884,114 858,129 832,114" fill="url(#topg)" stroke="#ff8a4d" stroke-opacity=".8"/>
+</g><text class="lb" x="858" y="182">script</text></g>
+<g><ellipse class="halo" cx="858" cy="268" rx="44" ry="24" fill="none" stroke="#e8571f" stroke-width="1.5" style="animation-delay:1.2s"/><g class="bob" style="animation-delay:-1.4s">
+<polygon points="832,254 858,269 858,295 832,280" fill="#1b1d21" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon points="884,254 858,269 858,295 884,280" fill="#111215" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon class="top" style="animation-delay:2.4s" points="858,239 884,254 858,269 832,254" fill="url(#topg)" stroke="#ff8a4d" stroke-opacity=".8"/>
+</g><text class="lb" x="858" y="322">ref</text></g>
+<g><ellipse class="halo" cx="968" cy="198" rx="44" ry="24" fill="none" stroke="#e8571f" stroke-width="1.5" style="animation-delay:1.8s"/><g class="bob" style="animation-delay:-2.1s">
+<polygon points="942,184 968,199 968,225 942,210" fill="#1b1d21" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon points="994,184 968,199 968,225 994,210" fill="#111215" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon class="top" style="animation-delay:3.6s" points="968,169 994,184 968,199 942,184" fill="url(#topg)" stroke="#ff8a4d" stroke-opacity=".8"/>
+</g><text class="lb" x="968" y="252">/flow</text></g>
+<g><ellipse class="halo" cx="1074" cy="128" rx="44" ry="24" fill="none" stroke="#e8571f" stroke-width="1.5" style="animation-delay:2.4s"/><g class="bob" style="animation-delay:-2.8s">
+<polygon points="1048,114 1074,129 1074,155 1048,140" fill="#1b1d21" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon points="1100,114 1074,129 1074,155 1100,140" fill="#111215" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon class="top" style="animation-delay:4.8s" points="1074,99 1100,114 1074,129 1048,114" fill="url(#topg)" stroke="#ff8a4d" stroke-opacity=".8"/>
+</g><text class="lb" x="1074" y="182">agy</text></g>
+<g><ellipse class="halo" cx="1074" cy="268" rx="44" ry="24" fill="none" stroke="#e8571f" stroke-width="1.5" style="animation-delay:3.0s"/><g class="bob" style="animation-delay:-3.5s">
+<polygon points="1048,254 1074,269 1074,295 1048,280" fill="#1b1d21" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon points="1100,254 1074,269 1074,295 1100,280" fill="#111215" stroke="#e8571f" stroke-opacity=".5"/>
+<polygon class="top" style="animation-delay:6.0s" points="1074,239 1100,254 1074,269 1048,254" fill="url(#topg)" stroke="#ff8a4d" stroke-opacity=".8"/>
+</g><text class="lb" x="1074" y="322">claude</text></g>
+<text class="k in d1" x="64" y="88">VTLO · SKILL PIPELINES</text>
+<text class="t in d2" x="60" y="170" fill="url(#title)">VTLO-visutool</text>
+<text class="s in d3" x="64" y="212">Any workflow, as a clickable 3D pipeline.</text>
+<g class="in d4"><rect x="64" y="236" width="168" height="40" rx="6" fill="#111317" stroke="#e8571f" stroke-opacity=".6"/>
+<text class="cmd" x="82" y="263"><tspan fill="#e8571f">›</tspan> /flow<tspan class="cur" fill="#e8571f"> _</tspan></text></g>
+<g class="in d5"><text class="m" x="64" y="316"><tspan fill="#ff8a4d">AGY</tspan><tspan dx="22" fill="#2fd6ff">CLAUDE</tspan><tspan dx="22" fill="#ffb81c">NODE ≥ 18</tspan><tspan dx="22" fill="#5c6570">ZERO DEPS · TERMUX OK</tspan></text></g>
+</svg>

@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="VTLO-visutool" width="100%"></p>
+
 <p align="center"><img src="docs/preview.png" alt="VTLO-visutool: 3D pipeline running" width="100%"></p>
 
 # VTLO-visutool  (`/flow`)  ·  [Français](README.fr.md)
